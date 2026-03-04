@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>英语专业合规与创译服务</title>
+    <style>
+        /* 基础重置与全局样式 */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            background-color: #0a0a0a; /* 极简暗黑背景 */
+            color: #ffffff;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* 首页头部 (Hero Section) */
+        .hero {
+            text-align: center;
+            padding: 120px 20px 100px;
+            background: radial-gradient(circle at center, #1f1f1f 0%, #0a0a0a 70%);
+            border-bottom: 1px solid #222;
+        }
+        .logo {
+            width: 180px;
+            margin-bottom: 30px;
+            /* 适配暗黑模式的微调 */
+            filter: drop-shadow(0px 4px 15px rgba(212, 175, 55, 0.2)); 
+        }
+        .hero h1 {
+            color: #d4af37; /* 质感暗金色 */
+            font-size: 3.5em;
+            margin-bottom: 20px;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            color: #b0b0b0;
+            max-width: 800px;
+            margin: 0 auto 40px;
+        }
+        .cta-btn {
+            background-color: #d4af37;
+            color: #0a0a0a;
+            padding: 16px 45px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            border-radius: 4px;
+            display: inline-block;
+            transition: all 0.3s ease;
+        }
+        .cta-btn:hover {
+            background-color: #ebd075;
+            box-shadow: 0px 0px 20px rgba(212, 175, 55, 0.4);
+        }
+
+        /* 核心服务矩阵 (Core Services) */
+        .services {
+            padding: 100px 20px;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            color: #d4af37;
+            margin-bottom: 60px;
+            letter-spacing: 1.5px;
+        }
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 40px;
+        }
+        .service-card {
+            background-color: #141414;
+            padding: 40px 30px;
+            border: 1px solid #2a2a2a;
+            border-top: 4px solid #d4af37; /* 顶部金色强调线 */
+            border-radius: 6px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(0,0,0, 0.5);
+            border-color: #444;
+        }
+        .service-card h3 {
+            color: #ffffff;
+            font-size: 1.4rem;
+            margin-top: 0;
+            margin-bottom: 20px;
+        }
+        .service-card ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            color: #a0a0a0;
+        }
+        .service-card li {
+            margin-bottom: 15px;
+            position: relative;
+            padding-left: 20px;
+        }
+        .service-card li::before {
+            content: "✦"; /* 定制列表符号 */
+            color: #d4af37;
+            position: absolute;
+            left: 0;
+            top: 2px;
+            font-size: 0.9em;
+        }
+
+        /* 联系方式 (Contact) */
+        .contact {
+            text-align: center;
+            padding: 80px 20px 100px;
+            background-color: #0f0f0f;
+            border-top: 1px solid #222;
+        }
+        .contact-box {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 40px;
+            background: linear-gradient(145deg, #1a1a1a, #111);
+            border: 1px solid #333;
+            border-radius: 8px;
+        }
+        .contact p {
+            font-size: 1.1rem;
+            color: #ccc;
+            margin-bottom: 25px;
+        }
+        .wechat-info {
+            font-size: 2rem;
+            color: #d4af37;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+        .wechat-label {
+            display: block;
+            font-size: 1rem;
+            color: #888;
+            margin-bottom: 5px;
+            font-weight: normal;
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <div class="container">
+            <img src="无水印.jpg" alt="Logo" class="logo">
+            <h1>把问题交给强者，<br>才是最高效的选择。</h1>
+            <p>我是一个由内而外都很强的人，如果你有任何英语相关的需求，欢迎随时联系我。</p>
+            <a href="#contact" class="cta-btn">立即联系我</a>
+        </div>
+    </section>
+
+    <section class="services">
+        <div class="container">
+            <h2 class="section-title">核心业务矩阵</h2>
+            <div class="service-grid">
+                
+                <div class="service-card">
+                    <h3>高精尖行业合规与质控</h3>
+                    <ul>
+                        <li>跨境法律文书「翻译+合规双审」一站式服务</li>
+                        <li>医药/医疗器械出海注册申报资料全流程翻译与质控</li>
+                        <li>金融跨境业务合规翻译与披露文件终审</li>
+                        <li>涉外知识产权英语服务</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <h3>泛娱乐与品牌出海</h3>
+                    <ul>
+                        <li>中小品牌出海「全渠道内容创译+调性管控」年框服务</li>
+                        <li>短剧/动漫/游戏出海「本地化译制+语境适配」全流程服务</li>
+                        <li>影视字幕组专业译制服务</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <h3>前沿技术赋能</h3>
+                    <ul>
+                        <li>AI译文专业精修与终审（PE服务）</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-box">
+                <p>如果你有任何英语相关的需求，欢迎随时添加微信探讨。</p>
+                <div class="wechat-info">
+                    <span class="wechat-label">WeChat / 微信</span>
+                    19313348091
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
